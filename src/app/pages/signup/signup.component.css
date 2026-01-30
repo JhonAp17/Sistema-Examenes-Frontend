@@ -1,0 +1,17 @@
+.full-width {
+  width: 100%;
+}
+.text-center{
+    text-align: center;
+}
+form {
+  max-width: 500px;   /* controla el ancho */
+  margin: 0 auto;     /* centra el formulario */
+}
+.bootstrap-wrapper {
+  min-height: 100vh;            /* ocupa toda la pantalla */
+  display: flex;
+  align-items: center;          /* centra vertical */
+  justify-content: center;      /* centra horizontal */
+}
+
