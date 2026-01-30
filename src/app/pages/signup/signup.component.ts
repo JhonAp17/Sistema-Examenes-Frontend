@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { UserService } from 'src/app/services/user.service';
-import { FormsModule } from '@angular/forms';
+
 
 @Component({
   selector: 'app-signup',
@@ -15,7 +15,7 @@ export class SignupComponent implements OnInit{
     nombre   : '',
     apellido : '',
     email    : '',
-    telefono : ''
+    telefono : '',
   }
 
   constructor(private userService:UserService){}
